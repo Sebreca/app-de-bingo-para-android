@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+.env*
+
+# Firma: nunca subir
+*.keystore
+*.jks
+keystore.properties
+
+# Entregables
+*.apk
+*.aab
+*.zip

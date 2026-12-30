@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mi Bingo</string>
+    <color name="ic_bg">#C8352B</color>
+    <style name="Theme.Bingo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7EFDD</item>
+    </style>
+</resources>
